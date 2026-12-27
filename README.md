@@ -1,25 +1,25 @@
-# Cheonan AI Ideas Competition
+# 천안시 AI 기본사회 아이디어 공모전
 
-Village-level transit accessibility in Dong-myeon, Buk-myeon, Seongnam-myeon, Susin-myeon, and Gwangdeok-myeon, Dongnam-gu, Cheonan. This project uses December 2026 research to identify where walking to a bus stop is difficult and to document the available alternatives.
+천안시 동남구 **동면·북면·성남면·수신면·광덕면**의 행정리 133곳을 대상으로 마을 거점에서 버스정류장까지의 보행 접근성을 살펴봤습니다. 2026년 12월에 확보한 공개자료를 바탕으로 도보거리, 보행 경사, 시내버스 정차, 수요응답형 교통(DRT) 운행 지역을 정리했습니다.
 
-## Open the results
+## 결과물
 
-- [Latest interactive accessibility map](maps/천안_5개면_정류장_지번_행정리_판정지도.html) — walking distance, steepest 90 m segment, bus-stop evidence, and parcel checks. Download the HTML and open it in a browser.
-- [Final village accessibility results](data/천안_5개면_행정리별_도보접근성_최종.csv) and [slope estimates](data/천안_5개면_행정리별_도보접근성_경사도추정.csv).
-- [Bus-stop verification record](data/천안_5개면_시내버스_정차_재검증_근거.csv) and [31 stops for official administrative-village confirmation](data/천안시_행정리_관할_공식확인_대상정류장_31건.csv).
-- [Demand-responsive transport map](images/천안_DRT_운행지역.png) — representative locations confirmed by the available sources. Earlier versions of the maps and tables are also included.
+- [최신 대화형 지도](maps/천안_5개면_정류장_지번_행정리_판정지도.html)에서 정류장까지의 도보거리, 가장 가파른 90m 구간, 시내버스 정차 근거, 지번 대조 결과를 확인할 수 있습니다. HTML을 내려받아 브라우저에서 열면 필터를 사용할 수 있습니다.
+- [행정리별 도보 접근성](data/천안_5개면_행정리별_도보접근성_최종.csv) · [보행 경사도 추정 결과](data/천안_5개면_행정리별_도보접근성_경사도추정.csv)
+- [시내버스 정차 재검증 근거](data/천안_5개면_시내버스_정차_재검증_근거.csv) · [행정리 관할 공식 확인 대상 31건](data/천안시_행정리_관할_공식확인_대상정류장_31건.csv)
+- [수요응답형 교통 운행지역 지도(PNG)](images/천안_DRT_운행지역.png)
 
-![Demand-responsive transport locations in Cheonan](images/천안_DRT_운행지역.png)
+![천안 수요응답형 교통 운행지역 지도](images/천안_DRT_운행지역.png)
 
-## Findings
+## 주요 결과
 
-- The comparison covers 133 administrative villages. Ten village origins are at least 1 km on foot from the selected bus stop. Five additional villages are below 1 km and have an estimated grade of at least 10% on their steepest 90 m segment.
-- The bus-stop review found 91 village-level stop matches, 5 shared-service cases, and 3 stops in adjoining legal villages. Within 31 cases with bus service in the same legal village, the parcel review identified 4 same-main-number candidates and left 27 cases with insufficient evidence. Three villages had no registered stop point within their legal-village boundaries.
-- Distances describe walking routes from the mapped village origins. Grades are estimates. Demand-responsive transport points show documented examples, and the full current list of Majung Taxi villages and pickup/drop-off locations remains unverified.
+- 이동권 개선 검토 대상은 **15곳**입니다. 선정 정류장까지 도보 **1km 이상인 10곳**과, **1km 미만이지만 가장 가파른 90m 구간의 추정 경사가 10% 이상인 5곳**을 포함했습니다.
+- 정차는 행정리 마을 91곳, 공동 생활권 5곳, 인접 법정리 이용 3곳에서 확인했습니다. 같은 법정리 내에 정류장이 있는 31곳 중 4곳은 조례와 지번 본번이 같은 소속 후보이며, 27곳은 행정리 소속 근거가 부족합니다. 3곳은 해당 법정리 안에 등록 정류장이 없었습니다.
+- 거리는 선정 거점에서 정류장까지의 도보 경로를 기준으로 집계했고, 경사는 지형 자료로 추정했습니다. DRT 지도는 공개자료에서 확인한 대표 지점을 표시합니다. 최신 마중택시 전체 운영 마을과 마을별 지정 승하차 지점은 확인되지 않았습니다.
 
-## Sources
+## 자료 출처
 
-- [Cheonan bus timetables](https://its.cheonan.go.kr/bis/timeTable.do) and [national bus stop locations](https://www.data.go.kr/data/15067528/fileData.do)
-- [Cheonan village jurisdiction ordinance](https://www.elis.go.kr/alrpop/alrDtlsPop?alrNo=44130103249062&histNo=049), [LX legal-village boundaries](https://geomarket.kr/user/dataset/view.do?data_sn=165), and [VWorld continuous cadastral map](https://www.vworld.kr/dtmk/dtmk_ntads_s002.do?dsId=30563&pageIndex=2)
-- [SGIS administrative boundaries](https://sgis.mods.go.kr/view/pss/openDataIntrcn) and [OpenStreetMap data attribution](https://www.openstreetmap.org/copyright)
-- [Chungcheongnam-do public taxi guide](https://transport.chungnam.go.kr/guide/taxi.do) and [Cheonan Majung Taxi reporting, December 2026](https://m.joongdo.co.kr/view.php?key=20261214010004599)
+- [천안시 시내버스 시간표](https://its.cheonan.go.kr/bis/timeTable.do) · [국토교통부 전국 버스정류장 위치정보](https://www.data.go.kr/data/15067528/fileData.do)
+- [천안시 통·반 관할구역 조례](https://www.elis.go.kr/alrpop/alrDtlsPop?alrNo=44130103249062&histNo=049) · [LX 법정리 경계](https://geomarket.kr/user/dataset/view.do?data_sn=165) · [브이월드 연속지적도](https://www.vworld.kr/dtmk/dtmk_ntads_s002.do?dsId=30563&pageIndex=2)
+- [통계지리정보서비스(SGIS) 행정구역 경계](https://sgis.mods.go.kr/view/pss/openDataIntrcn) · [OpenStreetMap 데이터 이용 조건](https://www.openstreetmap.org/copyright)
+- [충청남도 공공형 택시 운행 안내](https://transport.chungnam.go.kr/guide/taxi.do) · [2026년 12월 천안 마중택시 운영 보도](https://m.joongdo.co.kr/view.php?key=20261214010004599)
